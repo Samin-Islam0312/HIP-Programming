@@ -1,0 +1,644 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Linux - 4.18.0-553.16.1.el8_10.x86_64 - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /opt/cray/pe/craype/2.7.32/bin/cc 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is CrayClang, found in:
+        /home/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/3.31.2/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineCXXCompiler.cmake:126 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler: /opt/cray/pe/craype/2.7.32/bin/CC 
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "a.out"
+      
+      The CXX compiler identification is CrayClang, found in:
+        /home/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/3.31.2/CompilerIdCXX/a.out
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/home/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-NfbMYh"
+      binary: "/home/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-NfbMYh"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-NfbMYh'
+        
+        Run Build Command(s): /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/bin/cmake -E env VERBOSE=1 /usr/local/spack-tools/view/bin/gmake -f Makefile cmTC_1d421/fast
+        /usr/local/spack-tools/view/bin/gmake  -f CMakeFiles/cmTC_1d421.dir/build.make CMakeFiles/cmTC_1d421.dir/build
+        gmake[1]: Entering directory '/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-NfbMYh'
+        Building C object CMakeFiles/cmTC_1d421.dir/CMakeCCompilerABI.c.o
+        /opt/cray/pe/craype/2.7.32/bin/cc   -v -o CMakeFiles/cmTC_1d421.dir/CMakeCCompilerABI.c.o -c /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeCCompilerABI.c
+        Cray clang version 20.0.0  (8a1c0a28f36ae0bf2fce3f49eb977f008b7bbf87)
+        Target: x86_64-unknown-linux-gnu
+        Thread model: posix
+        InstalledDir: /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin
+        Build config: +assertions
+        Found candidate GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13
+        Selected GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13
+        Candidate multilib: .;@m64
+        Candidate multilib: 32;@m32
+        Selected multilib: .;@m64
+        Found HIP installation: /opt/rocm, version 7.2.53211
+         (in-process)
+         "/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin/clang-20" -cc1 -triple x86_64-unknown-linux-gnu -mllvm -cray-omp-opt-fork-call -mllvm -cray-omp-parallel-opt-call -mllvm -cray-openmp-rename-outlined -fcray-gpu -flocal-restrict -mllvm -cray-enhanced-asm=1 -fenhanced-asm=1 -mllvm -cray-enhanced-ir=1 -fenhanced-ir=1 -fomp-local-offload-table -ffortran -emit-obj -disable-free -clear-ast-before-backend -main-file-name CMakeCCompilerABI.c -mrelocation-model static -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu znver2 -debugger-tuning=gdb -fdebug-compilation-dir=/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-NfbMYh -v -fcoverage-compilation-dir=/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-NfbMYh -resource-dir /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20 -isystem /opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include -isystem /opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs -D __CRAY_X86_ROME -D __CRAYXT_COMPUTE_LINUX_TARGET -I /opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include -I /opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include -internal-isystem /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include -internal-isystem /usr/local/include -internal-isystem /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../x86_64-redhat-linux/include -internal-externc-isystem /include -internal-externc-isystem /usr/include -ferror-limit 19 -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_1d421.dir/CMakeCCompilerABI.c.o -x c /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeCCompilerABI.c
+        clang -cc1 version 20.1.6 based upon LLVM 20.1.6 default target x86_64-unknown-linux-gnu
+        ignoring nonexistent directory "/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../x86_64-redhat-linux/include"
+        ignoring nonexistent directory "/include"
+        ignoring duplicate directory "/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include
+         /opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include
+         /opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include
+         /opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs
+         /usr/local/include
+         /usr/include
+        End of search list.
+        Linking C executable cmTC_1d421
+        /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1d421.dir/link.txt --verbose=1
+        Cray clang version 20.0.0  (8a1c0a28f36ae0bf2fce3f49eb977f008b7bbf87)
+        Target: x86_64-unknown-linux-gnu
+        Thread model: posix
+        InstalledDir: /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin
+        Build config: +assertions
+        Found candidate GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13
+        Selected GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13
+        Candidate multilib: .;@m64
+        Candidate multilib: 32;@m32
+        Selected multilib: .;@m64
+        Found HIP installation: /opt/rocm, version 7.2.53211
+         "/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin/ld.lld" --hash-style=gnu --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_1d421 /lib/../lib64/crt1.o /lib/../lib64/crti.o /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtbegin-x86_64.o /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/crtfastmath.o -L/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/lib -L/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/lib -L/opt/cray/pe/cce/20.0.0/cce/x86_64/lib/pkgconfig/../ -L/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13 -L/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/lib -L/usr/lib -plugin-opt=mcpu=znver2 -plugin-opt=lto=0 -plugin-opt=defaults=cray -plugin-opt=mllvm=-cray-math-precision=none -rpath=/opt/cray/pe/cce/20.0.0/cce/x86_64/lib CMakeFiles/cmTC_1d421.dir/CMakeCCompilerABI.c.o --as-needed -lsci_cray_mpi --no-as-needed --as-needed -lsci_cray --no-as-needed -ldl --as-needed -lmpi_cray --no-as-needed -lstdc++ --as-needed -lpgas-shmem --no-as-needed -lfi -lquadmath -lmodules -lfi -lcraymath -lf -lu -lcsup --as-needed -lpthread -latomic --no-as-needed --as-needed -lm --no-as-needed --disable-new-dtags /storage/packages/cray/pe/cce/20.0.0/cce/x86_64/lib/no_mmap.o /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a --as-needed -L/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib -rpath=/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/libunwind.so -lunwind --no-as-needed -lc /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a --as-needed -L/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib -rpath=/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/libunwind.so -lunwind --no-as-needed /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtend-x86_64.o /lib/../lib64/crtn.o
+        /opt/cray/pe/craype/2.7.32/bin/cc  -v CMakeFiles/cmTC_1d421.dir/CMakeCCompilerABI.c.o -o cmTC_1d421
+        gmake[1]: Leaving directory '/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-NfbMYh'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include]
+          add: [/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include]
+          add: [/opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include]
+          add: [/opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs]
+          add: [/usr/local/include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include] ==> [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include]
+        collapse include dir [/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include] ==> [/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include]
+        collapse include dir [/opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include] ==> [/opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include]
+        collapse include dir [/opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs] ==> [/opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include;/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include;/opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include;/opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs;/usr/local/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/home/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-NfbMYh']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/bin/cmake -E env VERBOSE=1 /usr/local/spack-tools/view/bin/gmake -f Makefile cmTC_1d421/fast]
+        ignore line: [/usr/local/spack-tools/view/bin/gmake  -f CMakeFiles/cmTC_1d421.dir/build.make CMakeFiles/cmTC_1d421.dir/build]
+        ignore line: [gmake[1]: Entering directory '/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-NfbMYh']
+        ignore line: [Building C object CMakeFiles/cmTC_1d421.dir/CMakeCCompilerABI.c.o]
+        ignore line: [/opt/cray/pe/craype/2.7.32/bin/cc   -v -o CMakeFiles/cmTC_1d421.dir/CMakeCCompilerABI.c.o -c /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeCCompilerABI.c]
+        ignore line: [Cray clang version 20.0.0  (8a1c0a28f36ae0bf2fce3f49eb977f008b7bbf87)]
+        ignore line: [Target: x86_64-unknown-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin]
+        ignore line: [Build config: +assertions]
+        ignore line: [Found candidate GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13]
+        ignore line: [Selected GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13]
+        ignore line: [Candidate multilib: .]
+        ignore line: [@m64]
+        ignore line: [Candidate multilib: 32]
+        ignore line: [@m32]
+        ignore line: [Selected multilib: .]
+        ignore line: [@m64]
+        ignore line: [Found HIP installation: /opt/rocm  version 7.2.53211]
+        ignore line: [ (in-process)]
+        ignore line: [ "/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin/clang-20" -cc1 -triple x86_64-unknown-linux-gnu -mllvm -cray-omp-opt-fork-call -mllvm -cray-omp-parallel-opt-call -mllvm -cray-openmp-rename-outlined -fcray-gpu -flocal-restrict -mllvm -cray-enhanced-asm=1 -fenhanced-asm=1 -mllvm -cray-enhanced-ir=1 -fenhanced-ir=1 -fomp-local-offload-table -ffortran -emit-obj -disable-free -clear-ast-before-backend -main-file-name CMakeCCompilerABI.c -mrelocation-model static -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu znver2 -debugger-tuning=gdb -fdebug-compilation-dir=/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-NfbMYh -v -fcoverage-compilation-dir=/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-NfbMYh -resource-dir /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20 -isystem /opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include -isystem /opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs -D __CRAY_X86_ROME -D __CRAYXT_COMPUTE_LINUX_TARGET -I /opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include -I /opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include -internal-isystem /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include -internal-isystem /usr/local/include -internal-isystem /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../x86_64-redhat-linux/include -internal-externc-isystem /include -internal-externc-isystem /usr/include -ferror-limit 19 -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_1d421.dir/CMakeCCompilerABI.c.o -x c /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeCCompilerABI.c]
+        ignore line: [clang -cc1 version 20.1.6 based upon LLVM 20.1.6 default target x86_64-unknown-linux-gnu]
+        ignore line: [ignoring nonexistent directory "/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../x86_64-redhat-linux/include"]
+        ignore line: [ignoring nonexistent directory "/include"]
+        ignore line: [ignoring duplicate directory "/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include]
+        ignore line: [ /opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include]
+        ignore line: [ /opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include]
+        ignore line: [ /opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Linking C executable cmTC_1d421]
+        ignore line: [/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1d421.dir/link.txt --verbose=1]
+        ignore line: [Cray clang version 20.0.0  (8a1c0a28f36ae0bf2fce3f49eb977f008b7bbf87)]
+        ignore line: [Target: x86_64-unknown-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin]
+        ignore line: [Build config: +assertions]
+        ignore line: [Found candidate GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13]
+        ignore line: [Selected GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13]
+        ignore line: [Candidate multilib: .]
+        ignore line: [@m64]
+        ignore line: [Candidate multilib: 32]
+        ignore line: [@m32]
+        ignore line: [Selected multilib: .]
+        ignore line: [@m64]
+        ignore line: [Found HIP installation: /opt/rocm  version 7.2.53211]
+        link line: [ "/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin/ld.lld" --hash-style=gnu --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_1d421 /lib/../lib64/crt1.o /lib/../lib64/crti.o /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtbegin-x86_64.o /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/crtfastmath.o -L/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/lib -L/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/lib -L/opt/cray/pe/cce/20.0.0/cce/x86_64/lib/pkgconfig/../ -L/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13 -L/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/lib -L/usr/lib -plugin-opt=mcpu=znver2 -plugin-opt=lto=0 -plugin-opt=defaults=cray -plugin-opt=mllvm=-cray-math-precision=none -rpath=/opt/cray/pe/cce/20.0.0/cce/x86_64/lib CMakeFiles/cmTC_1d421.dir/CMakeCCompilerABI.c.o --as-needed -lsci_cray_mpi --no-as-needed --as-needed -lsci_cray --no-as-needed -ldl --as-needed -lmpi_cray --no-as-needed -lstdc++ --as-needed -lpgas-shmem --no-as-needed -lfi -lquadmath -lmodules -lfi -lcraymath -lf -lu -lcsup --as-needed -lpthread -latomic --no-as-needed --as-needed -lm --no-as-needed --disable-new-dtags /storage/packages/cray/pe/cce/20.0.0/cce/x86_64/lib/no_mmap.o /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a --as-needed -L/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib -rpath=/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/libunwind.so -lunwind --no-as-needed -lc /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a --as-needed -L/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib -rpath=/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/libunwind.so -lunwind --no-as-needed /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtend-x86_64.o /lib/../lib64/crtn.o]
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin/ld.lld] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_1d421] ==> ignore
+          arg [/lib/../lib64/crt1.o] ==> obj [/lib/../lib64/crt1.o]
+          arg [/lib/../lib64/crti.o] ==> obj [/lib/../lib64/crti.o]
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtbegin-x86_64.o] ==> obj [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtbegin-x86_64.o]
+          arg [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/crtfastmath.o] ==> obj [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/crtfastmath.o]
+          arg [-L/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/lib] ==> dir [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/lib]
+          arg [-L/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/lib] ==> dir [/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/lib]
+          arg [-L/opt/cray/pe/cce/20.0.0/cce/x86_64/lib/pkgconfig/../] ==> dir [/opt/cray/pe/cce/20.0.0/cce/x86_64/lib/pkgconfig/../]
+          arg [-L/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13] ==> dir [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13]
+          arg [-L/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../lib64] ==> dir [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [-plugin-opt=mcpu=znver2] ==> ignore
+          arg [-plugin-opt=lto=0] ==> ignore
+          arg [-plugin-opt=defaults=cray] ==> ignore
+          arg [-plugin-opt=mllvm=-cray-math-precision=none] ==> ignore
+          arg [-rpath=/opt/cray/pe/cce/20.0.0/cce/x86_64/lib] ==> ignore
+          arg [CMakeFiles/cmTC_1d421.dir/CMakeCCompilerABI.c.o] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lsci_cray_mpi] ==> lib [sci_cray_mpi]
+          arg [--no-as-needed] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lsci_cray] ==> lib [sci_cray]
+          arg [--no-as-needed] ==> ignore
+          arg [-ldl] ==> lib [dl]
+          arg [--as-needed] ==> ignore
+          arg [-lmpi_cray] ==> lib [mpi_cray]
+          arg [--no-as-needed] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [--as-needed] ==> ignore
+          arg [-lpgas-shmem] ==> lib [pgas-shmem]
+          arg [--no-as-needed] ==> ignore
+          arg [-lfi] ==> lib [fi]
+          arg [-lquadmath] ==> lib [quadmath]
+          arg [-lmodules] ==> lib [modules]
+          arg [-lfi] ==> lib [fi]
+          arg [-lcraymath] ==> lib [craymath]
+          arg [-lf] ==> lib [f]
+          arg [-lu] ==> lib [u]
+          arg [-lcsup] ==> lib [csup]
+          arg [--as-needed] ==> ignore
+          arg [-lpthread] ==> lib [pthread]
+          arg [-latomic] ==> lib [atomic]
+          arg [--no-as-needed] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lm] ==> lib [m]
+          arg [--no-as-needed] ==> ignore
+          arg [--disable-new-dtags] ==> ignore
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce/x86_64/lib/no_mmap.o] ==> obj [/storage/packages/cray/pe/cce/20.0.0/cce/x86_64/lib/no_mmap.o]
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a] ==> lib [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a]
+          arg [--as-needed] ==> ignore
+          arg [-L/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib] ==> dir [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib]
+          arg [-rpath=/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib] ==> ignore
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/libunwind.so] ==> ignore
+          arg [-lunwind] ==> lib [unwind]
+          arg [--no-as-needed] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a] ==> lib [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a]
+          arg [--as-needed] ==> ignore
+          arg [-L/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib] ==> dir [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib]
+          arg [-rpath=/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib] ==> ignore
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/libunwind.so] ==> ignore
+          arg [-lunwind] ==> lib [unwind]
+          arg [--no-as-needed] ==> ignore
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtend-x86_64.o] ==> obj [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtend-x86_64.o]
+          arg [/lib/../lib64/crtn.o] ==> obj [/lib/../lib64/crtn.o]
+        linker tool for 'C': /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin/ld.lld
+        remove lib [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a]
+        remove lib [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a]
+        collapse obj [/lib/../lib64/crt1.o] ==> [/lib64/crt1.o]
+        collapse obj [/lib/../lib64/crti.o] ==> [/lib64/crti.o]
+        collapse obj [/lib/../lib64/crtn.o] ==> [/lib64/crtn.o]
+        collapse library dir [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/lib] ==> [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/lib]
+        collapse library dir [/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/lib] ==> [/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/lib]
+        collapse library dir [/opt/cray/pe/cce/20.0.0/cce/x86_64/lib/pkgconfig/../] ==> [/opt/cray/pe/cce/20.0.0/cce/x86_64/lib]
+        collapse library dir [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13] ==> [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13]
+        collapse library dir [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../lib64] ==> [/opt/rh/gcc-toolset-13/root/usr/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        collapse library dir [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib] ==> [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib]
+        collapse library dir [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib] ==> [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib]
+        implicit libs: [sci_cray_mpi;sci_cray;dl;mpi_cray;stdc++;pgas-shmem;fi;quadmath;modules;fi;craymath;f;u;csup;pthread;atomic;m;unwind;c;unwind]
+        implicit objs: [/lib64/crt1.o;/lib64/crti.o;/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtbegin-x86_64.o;/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/crtfastmath.o;/storage/packages/cray/pe/cce/20.0.0/cce/x86_64/lib/no_mmap.o;/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtend-x86_64.o;/lib64/crtn.o]
+        implicit dirs: [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/lib;/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/lib;/opt/cray/pe/cce/20.0.0/cce/x86_64/lib;/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13;/opt/rh/gcc-toolset-13/root/usr/lib64;/lib64;/usr/lib64;/lib;/usr/lib;/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin/ld.lld" "-v"
+      Cray LLD 20.1.6 (https://github.hpe.com/hpcde/cce-cce 8a1c0a28f36ae0bf2fce3f49eb977f008b7bbf87) (compatible with GNU linkers)
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/home/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-o6PurO"
+      binary: "/home/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-o6PurO"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/home/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-o6PurO'
+        
+        Run Build Command(s): /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/bin/cmake -E env VERBOSE=1 /usr/local/spack-tools/view/bin/gmake -f Makefile cmTC_723bd/fast
+        /usr/local/spack-tools/view/bin/gmake  -f CMakeFiles/cmTC_723bd.dir/build.make CMakeFiles/cmTC_723bd.dir/build
+        gmake[1]: Entering directory '/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-o6PurO'
+        Building CXX object CMakeFiles/cmTC_723bd.dir/CMakeCXXCompilerABI.cpp.o
+        /opt/cray/pe/craype/2.7.32/bin/CC   -v -o CMakeFiles/cmTC_723bd.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
+        Cray clang version 20.0.0  (8a1c0a28f36ae0bf2fce3f49eb977f008b7bbf87)
+        Target: x86_64-unknown-linux-gnu
+        Thread model: posix
+        InstalledDir: /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin
+        Build config: +assertions
+        Found candidate GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13
+        Selected GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13
+        Candidate multilib: .;@m64
+        Candidate multilib: 32;@m32
+        Selected multilib: .;@m64
+        Found HIP installation: /opt/rocm, version 7.2.53211
+         (in-process)
+         "/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin/clang-20" -cc1 -triple x86_64-unknown-linux-gnu -mllvm -cray-omp-opt-fork-call -mllvm -cray-omp-parallel-opt-call -mllvm -cray-openmp-rename-outlined -fcray-gpu -flocal-restrict -mllvm -cray-enhanced-asm=1 -fenhanced-asm=1 -mllvm -cray-enhanced-ir=1 -fenhanced-ir=1 -fomp-local-offload-table -ffortran -emit-obj -disable-free -clear-ast-before-backend -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model static -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu znver2 -debugger-tuning=gdb -fdebug-compilation-dir=/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-o6PurO -v -fcoverage-compilation-dir=/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-o6PurO -resource-dir /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20 -isystem /opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include -isystem /opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs -D __CRAY_X86_ROME -D __CRAYXT_COMPUTE_LINUX_TARGET -I /opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include -I /opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include -internal-isystem /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13 -internal-isystem /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13/x86_64-redhat-linux -internal-isystem /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13/backward -internal-isystem /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include -internal-isystem /usr/local/include -internal-isystem /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../x86_64-redhat-linux/include -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdeprecated-macro -ferror-limit 19 -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_723bd.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp
+        clang -cc1 version 20.1.6 based upon LLVM 20.1.6 default target x86_64-unknown-linux-gnu
+        ignoring nonexistent directory "/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../x86_64-redhat-linux/include"
+        ignoring nonexistent directory "/include"
+        ignoring duplicate directory "/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include
+         /opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include
+         /opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include
+         /opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs
+         /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13
+         /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13/x86_64-redhat-linux
+         /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13/backward
+         /usr/local/include
+         /usr/include
+        End of search list.
+        Linking CXX executable cmTC_723bd
+        /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/bin/cmake -E cmake_link_script CMakeFiles/cmTC_723bd.dir/link.txt --verbose=1
+        Cray clang version 20.0.0  (8a1c0a28f36ae0bf2fce3f49eb977f008b7bbf87)
+        Target: x86_64-unknown-linux-gnu
+        Thread model: posix
+        InstalledDir: /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin
+        Build config: +assertions
+        Found candidate GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13
+        Selected GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13
+        Candidate multilib: .;@m64
+        Candidate multilib: 32;@m32
+        Selected multilib: .;@m64
+        Found HIP installation: /opt/rocm, version 7.2.53211
+         "/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin/ld.lld" --hash-style=gnu --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_723bd /lib/../lib64/crt1.o /lib/../lib64/crti.o /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtbegin-x86_64.o /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/crtfastmath.o -L/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/lib -L/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/lib -L/opt/cray/pe/cce/20.0.0/cce/x86_64/lib/pkgconfig/../ -L/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13 -L/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/lib -L/usr/lib -plugin-opt=mcpu=znver2 -plugin-opt=lto=0 -plugin-opt=defaults=cray -plugin-opt=mllvm=-cray-math-precision=none -rpath=/opt/cray/pe/cce/20.0.0/cce/x86_64/lib CMakeFiles/cmTC_723bd.dir/CMakeCXXCompilerABI.cpp.o --as-needed -lsci_cray_mpi --no-as-needed --as-needed -lsci_cray --no-as-needed -ldl --as-needed -lmpi_cray --no-as-needed -lstdc++ --as-needed -lpgas-shmem --no-as-needed -lfi -lquadmath -lmodules -lfi -lcraymath -lf -lu -lcsup --as-needed -lpthread -latomic --no-as-needed --as-needed -lm --no-as-needed --disable-new-dtags /storage/packages/cray/pe/cce/20.0.0/cce/x86_64/lib/no_mmap.o -lstdc++ -lm /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a --as-needed -L/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib -rpath=/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/libunwind.so -lunwind --no-as-needed -lc /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a --as-needed -L/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib -rpath=/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/libunwind.so -lunwind --no-as-needed /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtend-x86_64.o /lib/../lib64/crtn.o
+        /opt/cray/pe/craype/2.7.32/bin/CC  -v CMakeFiles/cmTC_723bd.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_723bd
+        gmake[1]: Leaving directory '/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-o6PurO'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include]
+          add: [/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include]
+          add: [/opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include]
+          add: [/opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs]
+          add: [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13]
+          add: [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13/x86_64-redhat-linux]
+          add: [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13/backward]
+          add: [/usr/local/include]
+          add: [/usr/include]
+        end of search list found
+        collapse include dir [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include] ==> [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include]
+        collapse include dir [/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include] ==> [/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include]
+        collapse include dir [/opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include] ==> [/opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include]
+        collapse include dir [/opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs] ==> [/opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs]
+        collapse include dir [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13] ==> [/opt/rh/gcc-toolset-13/root/usr/include/c++/13]
+        collapse include dir [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13/x86_64-redhat-linux] ==> [/opt/rh/gcc-toolset-13/root/usr/include/c++/13/x86_64-redhat-linux]
+        collapse include dir [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13/backward] ==> [/opt/rh/gcc-toolset-13/root/usr/include/c++/13/backward]
+        collapse include dir [/usr/local/include] ==> [/usr/local/include]
+        collapse include dir [/usr/include] ==> [/usr/include]
+        implicit include dirs: [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include;/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include;/opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include;/opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs;/opt/rh/gcc-toolset-13/root/usr/include/c++/13;/opt/rh/gcc-toolset-13/root/usr/include/c++/13/x86_64-redhat-linux;/opt/rh/gcc-toolset-13/root/usr/include/c++/13/backward;/usr/local/include;/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/home/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-o6PurO']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/bin/cmake -E env VERBOSE=1 /usr/local/spack-tools/view/bin/gmake -f Makefile cmTC_723bd/fast]
+        ignore line: [/usr/local/spack-tools/view/bin/gmake  -f CMakeFiles/cmTC_723bd.dir/build.make CMakeFiles/cmTC_723bd.dir/build]
+        ignore line: [gmake[1]: Entering directory '/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-o6PurO']
+        ignore line: [Building CXX object CMakeFiles/cmTC_723bd.dir/CMakeCXXCompilerABI.cpp.o]
+        ignore line: [/opt/cray/pe/craype/2.7.32/bin/CC   -v -o CMakeFiles/cmTC_723bd.dir/CMakeCXXCompilerABI.cpp.o -c /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [Cray clang version 20.0.0  (8a1c0a28f36ae0bf2fce3f49eb977f008b7bbf87)]
+        ignore line: [Target: x86_64-unknown-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin]
+        ignore line: [Build config: +assertions]
+        ignore line: [Found candidate GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13]
+        ignore line: [Selected GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13]
+        ignore line: [Candidate multilib: .]
+        ignore line: [@m64]
+        ignore line: [Candidate multilib: 32]
+        ignore line: [@m32]
+        ignore line: [Selected multilib: .]
+        ignore line: [@m64]
+        ignore line: [Found HIP installation: /opt/rocm  version 7.2.53211]
+        ignore line: [ (in-process)]
+        ignore line: [ "/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin/clang-20" -cc1 -triple x86_64-unknown-linux-gnu -mllvm -cray-omp-opt-fork-call -mllvm -cray-omp-parallel-opt-call -mllvm -cray-openmp-rename-outlined -fcray-gpu -flocal-restrict -mllvm -cray-enhanced-asm=1 -fenhanced-asm=1 -mllvm -cray-enhanced-ir=1 -fenhanced-ir=1 -fomp-local-offload-table -ffortran -emit-obj -disable-free -clear-ast-before-backend -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model static -mframe-pointer=all -fmath-errno -ffp-contract=on -fno-rounding-math -mconstructor-aliases -funwind-tables=2 -target-cpu znver2 -debugger-tuning=gdb -fdebug-compilation-dir=/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-o6PurO -v -fcoverage-compilation-dir=/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-o6PurO -resource-dir /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20 -isystem /opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include -isystem /opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs -D __CRAY_X86_ROME -D __CRAYXT_COMPUTE_LINUX_TARGET -I /opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include -I /opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include -internal-isystem /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13 -internal-isystem /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13/x86_64-redhat-linux -internal-isystem /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13/backward -internal-isystem /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include -internal-isystem /usr/local/include -internal-isystem /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../x86_64-redhat-linux/include -internal-externc-isystem /include -internal-externc-isystem /usr/include -fdeprecated-macro -ferror-limit 19 -fgnuc-version=4.2.1 -fskip-odr-check-in-gmf -fcxx-exceptions -fexceptions -faddrsig -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o CMakeFiles/cmTC_723bd.dir/CMakeCXXCompilerABI.cpp.o -x c++ /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [clang -cc1 version 20.1.6 based upon LLVM 20.1.6 default target x86_64-unknown-linux-gnu]
+        ignore line: [ignoring nonexistent directory "/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../x86_64-redhat-linux/include"]
+        ignore line: [ignoring nonexistent directory "/include"]
+        ignore line: [ignoring duplicate directory "/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/include]
+        ignore line: [ /opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/include]
+        ignore line: [ /opt/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/include]
+        ignore line: [ /opt/cray/pe/cce/20.0.0/cce/x86_64/include/craylibs]
+        ignore line: [ /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13]
+        ignore line: [ /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13/x86_64-redhat-linux]
+        ignore line: [ /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../include/c++/13/backward]
+        ignore line: [ /usr/local/include]
+        ignore line: [ /usr/include]
+        ignore line: [End of search list.]
+        ignore line: [Linking CXX executable cmTC_723bd]
+        ignore line: [/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/bin/cmake -E cmake_link_script CMakeFiles/cmTC_723bd.dir/link.txt --verbose=1]
+        ignore line: [Cray clang version 20.0.0  (8a1c0a28f36ae0bf2fce3f49eb977f008b7bbf87)]
+        ignore line: [Target: x86_64-unknown-linux-gnu]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin]
+        ignore line: [Build config: +assertions]
+        ignore line: [Found candidate GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13]
+        ignore line: [Selected GCC installation: /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13]
+        ignore line: [Candidate multilib: .]
+        ignore line: [@m64]
+        ignore line: [Candidate multilib: 32]
+        ignore line: [@m32]
+        ignore line: [Selected multilib: .]
+        ignore line: [@m64]
+        ignore line: [Found HIP installation: /opt/rocm  version 7.2.53211]
+        link line: [ "/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin/ld.lld" --hash-style=gnu --eh-frame-hdr -m elf_x86_64 -dynamic-linker /lib64/ld-linux-x86-64.so.2 -o cmTC_723bd /lib/../lib64/crt1.o /lib/../lib64/crti.o /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtbegin-x86_64.o /opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/crtfastmath.o -L/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/lib -L/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/lib -L/opt/cray/pe/cce/20.0.0/cce/x86_64/lib/pkgconfig/../ -L/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13 -L/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../lib64 -L/lib/../lib64 -L/usr/lib/../lib64 -L/lib -L/usr/lib -plugin-opt=mcpu=znver2 -plugin-opt=lto=0 -plugin-opt=defaults=cray -plugin-opt=mllvm=-cray-math-precision=none -rpath=/opt/cray/pe/cce/20.0.0/cce/x86_64/lib CMakeFiles/cmTC_723bd.dir/CMakeCXXCompilerABI.cpp.o --as-needed -lsci_cray_mpi --no-as-needed --as-needed -lsci_cray --no-as-needed -ldl --as-needed -lmpi_cray --no-as-needed -lstdc++ --as-needed -lpgas-shmem --no-as-needed -lfi -lquadmath -lmodules -lfi -lcraymath -lf -lu -lcsup --as-needed -lpthread -latomic --no-as-needed --as-needed -lm --no-as-needed --disable-new-dtags /storage/packages/cray/pe/cce/20.0.0/cce/x86_64/lib/no_mmap.o -lstdc++ -lm /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a --as-needed -L/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib -rpath=/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/libunwind.so -lunwind --no-as-needed -lc /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a --as-needed -L/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib -rpath=/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/libunwind.so -lunwind --no-as-needed /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtend-x86_64.o /lib/../lib64/crtn.o]
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin/ld.lld] ==> ignore
+          arg [--hash-style=gnu] ==> ignore
+          arg [--eh-frame-hdr] ==> ignore
+          arg [-m] ==> ignore
+          arg [elf_x86_64] ==> ignore
+          arg [-dynamic-linker] ==> ignore
+          arg [/lib64/ld-linux-x86-64.so.2] ==> ignore
+          arg [-o] ==> ignore
+          arg [cmTC_723bd] ==> ignore
+          arg [/lib/../lib64/crt1.o] ==> obj [/lib/../lib64/crt1.o]
+          arg [/lib/../lib64/crti.o] ==> obj [/lib/../lib64/crti.o]
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtbegin-x86_64.o] ==> obj [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtbegin-x86_64.o]
+          arg [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/crtfastmath.o] ==> obj [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/crtfastmath.o]
+          arg [-L/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/lib] ==> dir [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/lib]
+          arg [-L/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/lib] ==> dir [/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/lib]
+          arg [-L/opt/cray/pe/cce/20.0.0/cce/x86_64/lib/pkgconfig/../] ==> dir [/opt/cray/pe/cce/20.0.0/cce/x86_64/lib/pkgconfig/../]
+          arg [-L/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13] ==> dir [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13]
+          arg [-L/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../lib64] ==> dir [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../lib64]
+          arg [-L/lib/../lib64] ==> dir [/lib/../lib64]
+          arg [-L/usr/lib/../lib64] ==> dir [/usr/lib/../lib64]
+          arg [-L/lib] ==> dir [/lib]
+          arg [-L/usr/lib] ==> dir [/usr/lib]
+          arg [-plugin-opt=mcpu=znver2] ==> ignore
+          arg [-plugin-opt=lto=0] ==> ignore
+          arg [-plugin-opt=defaults=cray] ==> ignore
+          arg [-plugin-opt=mllvm=-cray-math-precision=none] ==> ignore
+          arg [-rpath=/opt/cray/pe/cce/20.0.0/cce/x86_64/lib] ==> ignore
+          arg [CMakeFiles/cmTC_723bd.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lsci_cray_mpi] ==> lib [sci_cray_mpi]
+          arg [--no-as-needed] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lsci_cray] ==> lib [sci_cray]
+          arg [--no-as-needed] ==> ignore
+          arg [-ldl] ==> lib [dl]
+          arg [--as-needed] ==> ignore
+          arg [-lmpi_cray] ==> lib [mpi_cray]
+          arg [--no-as-needed] ==> ignore
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [--as-needed] ==> ignore
+          arg [-lpgas-shmem] ==> lib [pgas-shmem]
+          arg [--no-as-needed] ==> ignore
+          arg [-lfi] ==> lib [fi]
+          arg [-lquadmath] ==> lib [quadmath]
+          arg [-lmodules] ==> lib [modules]
+          arg [-lfi] ==> lib [fi]
+          arg [-lcraymath] ==> lib [craymath]
+          arg [-lf] ==> lib [f]
+          arg [-lu] ==> lib [u]
+          arg [-lcsup] ==> lib [csup]
+          arg [--as-needed] ==> ignore
+          arg [-lpthread] ==> lib [pthread]
+          arg [-latomic] ==> lib [atomic]
+          arg [--no-as-needed] ==> ignore
+          arg [--as-needed] ==> ignore
+          arg [-lm] ==> lib [m]
+          arg [--no-as-needed] ==> ignore
+          arg [--disable-new-dtags] ==> ignore
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce/x86_64/lib/no_mmap.o] ==> obj [/storage/packages/cray/pe/cce/20.0.0/cce/x86_64/lib/no_mmap.o]
+          arg [-lstdc++] ==> lib [stdc++]
+          arg [-lm] ==> lib [m]
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a] ==> lib [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a]
+          arg [--as-needed] ==> ignore
+          arg [-L/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib] ==> dir [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib]
+          arg [-rpath=/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib] ==> ignore
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/libunwind.so] ==> ignore
+          arg [-lunwind] ==> lib [unwind]
+          arg [--no-as-needed] ==> ignore
+          arg [-lc] ==> lib [c]
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a] ==> lib [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a]
+          arg [--as-needed] ==> ignore
+          arg [-L/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib] ==> dir [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib]
+          arg [-rpath=/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib] ==> ignore
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/libunwind.so] ==> ignore
+          arg [-lunwind] ==> lib [unwind]
+          arg [--no-as-needed] ==> ignore
+          arg [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtend-x86_64.o] ==> obj [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtend-x86_64.o]
+          arg [/lib/../lib64/crtn.o] ==> obj [/lib/../lib64/crtn.o]
+        linker tool for 'CXX': /storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin/ld.lld
+        remove lib [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a]
+        remove lib [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/libclang_rt.builtins-x86_64.a]
+        collapse obj [/lib/../lib64/crt1.o] ==> [/lib64/crt1.o]
+        collapse obj [/lib/../lib64/crti.o] ==> [/lib64/crti.o]
+        collapse obj [/lib/../lib64/crtn.o] ==> [/lib64/crtn.o]
+        collapse library dir [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/lib] ==> [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/lib]
+        collapse library dir [/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/lib] ==> [/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/lib]
+        collapse library dir [/opt/cray/pe/cce/20.0.0/cce/x86_64/lib/pkgconfig/../] ==> [/opt/cray/pe/cce/20.0.0/cce/x86_64/lib]
+        collapse library dir [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13] ==> [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13]
+        collapse library dir [/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/../../../../lib64] ==> [/opt/rh/gcc-toolset-13/root/usr/lib64]
+        collapse library dir [/lib/../lib64] ==> [/lib64]
+        collapse library dir [/usr/lib/../lib64] ==> [/usr/lib64]
+        collapse library dir [/lib] ==> [/lib]
+        collapse library dir [/usr/lib] ==> [/usr/lib]
+        collapse library dir [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib] ==> [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib]
+        collapse library dir [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib] ==> [/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib]
+        implicit libs: [sci_cray_mpi;sci_cray;dl;mpi_cray;stdc++;pgas-shmem;fi;quadmath;modules;fi;craymath;f;u;csup;pthread;atomic;m;stdc++;m;unwind;c;unwind]
+        implicit objs: [/lib64/crt1.o;/lib64/crti.o;/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtbegin-x86_64.o;/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13/crtfastmath.o;/storage/packages/cray/pe/cce/20.0.0/cce/x86_64/lib/no_mmap.o;/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib/clang/20/lib/linux/clang_rt.crtend-x86_64.o;/lib64/crtn.o]
+        implicit dirs: [/opt/cray/pe/libsci/25.09.0/CRAY/20.0/x86_64/lib;/opt/cray/pe/mpich/9.0.1/ofi/cray/20.0/lib;/opt/cray/pe/cce/20.0.0/cce/x86_64/lib;/opt/rh/gcc-toolset-13/root/usr/lib/gcc/x86_64-redhat-linux/13;/opt/rh/gcc-toolset-13/root/usr/lib64;/lib64;/usr/lib64;/lib;/usr/lib;/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/lib]
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/Internal/CMakeDetermineLinkerId.cmake:40 (message)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:255 (cmake_determine_linker_id)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "/storage/packages/cray/pe/cce/20.0.0/cce-clang/x86_64/bin/ld.lld" "-v"
+      Cray LLD 20.1.6 (https://github.hpe.com/hpcde/cce-cce 8a1c0a28f36ae0bf2fce3f49eb977f008b7bbf87) (compatible with GNU linkers)
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/Internal/CheckSourceCompiles.cmake:108 (try_compile)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/Internal/CheckLinkerFlag.cmake:37 (cmake_check_source_compiles)"
+      - "/usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/share/cmake-3.31/Modules/CheckLinkerFlag.cmake:44 (cmake_check_linker_flag)"
+      - "/opt/rocm-7.2.4/lib/llvm/lib/cmake/llvm/AddLLVM.cmake:356 (check_linker_flag)"
+      - "/opt/rocm-7.2.4/lib/llvm/lib/cmake/llvm/AddLLVM.cmake:699 (add_link_opts)"
+      - "/opt/rocm-7.2.4/lib/llvm/lib/cmake/llvm/AddLLVM.cmake:940 (llvm_add_library)"
+      - "/opt/rocm-7.2.4/lib/llvm/lib/cmake/llvm/AddLLVM.cmake:1223 (add_llvm_library)"
+      - "pass/CMakeLists.txt:1 (add_llvm_pass_plugin)"
+    checks:
+      - "Performing Test LLVM_LINKER_SUPPORTS_B_SYMBOLIC_FUNCTIONS"
+    directories:
+      source: "/home/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-7qSX19"
+      binary: "/home/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-7qSX19"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/opt/rocm-7.2.4/lib/llvm/lib/cmake/llvm;/opt/rocm-7.2.4/lib/llvm/lib/cmake/llvm"
+    buildResult:
+      variable: "LLVM_LINKER_SUPPORTS_B_SYMBOLIC_FUNCTIONS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-7qSX19'
+        
+        Run Build Command(s): /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/bin/cmake -E env VERBOSE=1 /usr/local/spack-tools/view/bin/gmake -f Makefile cmTC_91e3a/fast
+        /usr/local/spack-tools/view/bin/gmake  -f CMakeFiles/cmTC_91e3a.dir/build.make CMakeFiles/cmTC_91e3a.dir/build
+        gmake[1]: Entering directory '/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-7qSX19'
+        Building CXX object CMakeFiles/cmTC_91e3a.dir/src.cxx.o
+        /opt/cray/pe/craype/2.7.32/bin/CC -DLLVM_LINKER_SUPPORTS_B_SYMBOLIC_FUNCTIONS   -o CMakeFiles/cmTC_91e3a.dir/src.cxx.o -c /home/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-7qSX19/src.cxx
+        Linking CXX executable cmTC_91e3a
+        /usr/local/spack-tools/spack/opt/spack/linux-centos7-x86_64_v3/gcc-10.5.0/cmake-3.31.2-yxbmt5sncfk373kdhkfp2fu4agts4rvl/bin/cmake -E cmake_link_script CMakeFiles/cmTC_91e3a.dir/link.txt --verbose=1
+        /opt/cray/pe/craype/2.7.32/bin/CC -Wl,-Bsymbolic-functions CMakeFiles/cmTC_91e3a.dir/src.cxx.o -o cmTC_91e3a
+        gmake[1]: Leaving directory '/storage/users/sislam3/AMD_HIP/llvmIR/build/CMakeFiles/CMakeScratch/TryCompile-7qSX19'
+        
+      exitCode: 0
+...

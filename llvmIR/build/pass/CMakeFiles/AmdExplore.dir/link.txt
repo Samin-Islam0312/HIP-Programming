@@ -1,0 +1,1 @@
+/opt/cray/pe/craype/2.7.32/bin/CC -fPIC  -Wl,--gc-sections -Xlinker --dependency-file=CMakeFiles/AmdExplore.dir/link.d -shared  -o AmdExplore.so CMakeFiles/AmdExplore.dir/pass.cpp.o  -Wl,-rpath,"\$ORIGIN/../lib:/opt/rocm-7.2.4/lib/llvm/lib:"
